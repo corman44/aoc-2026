@@ -1,0 +1,4 @@
+/target
+# puzzle inputs are personal; AoC asks that they not be committed
+input*.txt
+.env
