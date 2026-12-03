@@ -1,7 +1,12 @@
 #[tracing::instrument(skip(input))]
 pub fn process(input: &str) -> miette::Result<String> {
-    let _ = input;
-    todo!("day-02 - part 2")
+    let program = input.trim().chars();
+    let mut waypoints = "roygbv".chars().cycle();
+    let _moved = waypoints.next();
+
+    // TODO collect each of the 
+
+    Ok(("NOTDONE".to_string()))
 }
 
 #[cfg(test)]
